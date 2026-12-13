@@ -5,8 +5,8 @@ tuteTable.addEventListener('blur', saveData);
 
 function loadData(){
      let tuteData = JSON.parse(localStorage.getItem("tute-data"));
-     tuteTable.innerHTML = tuteData;
-     console.log(tuteData);
+     tuteData && tuteTable.innerHTML = tuteData;
+     //console.log(tuteData);
 }
 loadData();
 
