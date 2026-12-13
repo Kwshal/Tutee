@@ -1,0 +1,25 @@
+* {
+     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.table-wrapper {
+     width: clamp(300px, 100%, 600px);
+     overflow-x: auto;
+     scrollbar-width: none;
+     
+}
+table {
+     border-collapse: collapse;
+     min-width: 400px;
+}
+th {
+     padding: 5px;
+     text-align: center;
+    border: 1px solid #ddd;
+}
+td {
+     width: fit-content;
+     word-wrap: none;
+     padding: 5px 10px;
+     text-align: center;
+    border: 1px solid #ddd;
+}
