@@ -10,8 +10,9 @@ addBtn.addEventListener('click', () => {
      let cells = [];
      for (let i = 0; i < 5; i++) {
           cells[i] = newRow.insertCell(i);
-          cells[i].textContent = '-';
+          // cells[i].textContent = '-';
      }
+     cells[0].textContent = '(Name)';
      cells[0].focus();
 });
 
@@ -28,7 +29,7 @@ function editData() {
 }
 
 function saveData(){
-     const emptyRows = Array.from(tuteTable.rows).filter(row => Array.from(row.cells).some(cell => cell.textContent.trim() === ''));
+     const emptyRows = Array.from(tuteTable.rows).filter(row => row.cells[0].textContent.trim() === '');
      emptyRows.forEach(row => row.remove());
      let tuteData = tuteTable.innerHTML;
      localStorage.setItem("tute-data", JSON.stringify(tuteData));

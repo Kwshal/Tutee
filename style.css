@@ -37,9 +37,6 @@ td {
      padding: 5px 10px;
      text-align: center;
     border: 1px solid #ddd;
-    &:empty {
-        background: coral;
-    }
 }
 
 #add-btn {
