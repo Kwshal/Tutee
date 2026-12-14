@@ -1,15 +1,31 @@
 * {
-     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+     font-family: monospace;
+     padding: 0;
+     margin: 0;
+     color: #555;
 }
+body {
+     background-color: #f8f8f0;
+}
+main {
+     width: max-content;
+     display: flex;
+     flex-direction: column;
+     gap: 10px;
+     padding: 15px;
+}
+
 .table-wrapper {
      width: clamp(300px, 100%, 600px);
      overflow-x: auto;
      scrollbar-width: none;
-     
+     /* border-radius: 5px; */
+     /* border: 1px solid #ddd; */
 }
 table {
      border-collapse: collapse;
-     min-width: 400px;
+     min-width: 300px;
+     outline: none;
 }
 th {
      padding: 5px;
@@ -18,8 +34,18 @@ th {
 }
 td {
      width: fit-content;
-     word-wrap: none;
      padding: 5px 10px;
      text-align: center;
     border: 1px solid #ddd;
+    &:empty {
+        background: coral;
+    }
+}
+
+#add-btn {
+     width: fit-content;
+     border: 1px solid #ddd;
+     border-radius: 5px;
+     padding: 5px 10px;
+     background: #eee;
 }
