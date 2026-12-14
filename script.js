@@ -29,7 +29,7 @@ function editData() {
 }
 
 function saveData(){
-     const emptyRows = Array.from(tuteTable.rows).filter(row => row.cells[0].textContent.trim() === '');
+     const emptyRows = Array.from(tuteTable.rows).filter(row => row.cells[0].textContent.trim() === '' || row.cells[0].textContent.trim() === '(Name)');
      emptyRows.forEach(row => row.remove());
      let tuteData = tuteTable.innerHTML;
      localStorage.setItem("tute-data", JSON.stringify(tuteData));
